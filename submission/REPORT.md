@@ -3,7 +3,7 @@
 Họ tên: Trần Thái Hưng · MSSV: 2A202603557 · Máy: Kaggle GPU T4 · Adapter: live do tôi train
 Đường: LogiX · Model: Qwen3-0.6B
 Repo: K5-L3A-Track3-Day21-TranThaiHung-2A202603557-LoRASFT
-Link adapter / GGUF: [điền link HF hoặc Drive] · Công cụ AI đã dùng: Claude Code (hướng dẫn chạy lab, soạn nháp report, góp ý và sửa nhận xét mask audit)
+Link adapter / GGUF: (https://drive.google.com/drive/folders/1ywDbIdiJ0xdB8IFAeknB2csXSZAgxfe6?usp=drive_link) · Công cụ AI đã dùng: Claude Code (hướng dẫn chạy lab, soạn nháp report, góp ý và sửa nhận xét mask audit)
 
 ## 1 · Mask audit
 Ở dòng mẫu (task A-0002, quyết định 3/4), loss chỉ tính trên 37 / 1194 token (3.1%): tool call `assign_vehicle` và `<|im_end|>`. System prompt, câu người dùng, các lượt trước và mọi tool result chỉ là ngữ cảnh. Tool result bị loại vì đó là dữ liệu môi trường trả về; train lên nó là dạy model tự bịa kết quả tool.
